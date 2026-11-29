@@ -80,6 +80,7 @@ pub const HOST_METHODS: &[&str] = &[
     "host.selection.read",
     "host.window.visibility",
     "host.window.suppressBlur",
+    "host.window.launchCommand",
     "host.dialog.confirm",
     "host.quicklinks.create",
     "host.screen.capture",
